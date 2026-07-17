@@ -1,0 +1,8 @@
+1. 在 GitHub 新建 Public 仓库，例如：xinjiang-page。
+2. 点击 Add file → Upload files。
+3. 上传本文件夹中的 index.html、background.jpg、.nojekyll（不要只上传 zip 文件）。
+4. 打开仓库 Settings → Pages。
+5. Source 选择 Deploy from a branch；Branch 选择 main；Folder 选择 /(root)，然后保存。
+6. 等待部署完成，访问：https://你的GitHub用户名.github.io/xinjiang-page/
+7. 打开 Readymag_纯iframe代码.txt，将 src 地址替换为第 6 步的网址。
+8. Readymag 免费版中删除原来的完整 HTML/srcdoc 代码，只粘贴单独的 iframe 标签。
